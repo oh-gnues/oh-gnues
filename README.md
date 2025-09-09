@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm Seungho Kim (oh-gnues)
+
 <!--
 **oh-gnues/oh-gnues** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
